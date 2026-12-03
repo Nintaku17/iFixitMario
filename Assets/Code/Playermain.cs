@@ -125,7 +125,7 @@ Vector2 hi;
 
         //Jump
         grourem -= Time.deltaTime;
-        if(MathF.Abs(myRB.linearVelocity.y)<=0.05f)
+        if(MathF.Abs(myRB.linearVelocity.y)<=0.001f)
         {
             
             jumpedddd = false;
