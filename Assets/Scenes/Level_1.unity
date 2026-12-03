@@ -4756,6 +4756,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8557941832360600783, guid: c0e4d03d973e2de4db60fef83de7c4ef, type: 3}
     - target: {fileID: 4063273990719002916, guid: 0b7d025c6e0687d429c62c1c849c8d96, type: 3}
+      propertyPath: Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4063273990719002916, guid: 0b7d025c6e0687d429c62c1c849c8d96, type: 3}
       propertyPath: playerLocation
       value: 
       objectReference: {fileID: 0}

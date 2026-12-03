@@ -525,21 +525,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Design
-
-    ///
-
-
-    Programmer
-
-    ///
-
-
-    Artist
-
-    ///
-
-'
+  m_text: "Design\nAaron \n\nProgrammer\nElijah \n\nArtist\nDanielle\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1292,15 +1278,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '-Fix (E) atleast three broken objects to complete a level, You can fix
-    more to get the max score
-
-
-    -You can fix more to get the max score
-
-
-    -Various
-    dangers will reside within your work area, avoid them.'
+  m_text: "-Fix (E) atleast three broken objects to complete a level, You can fix
+    more to get the max score. \n\n- AD to move, Space to jump (Their is double jump)\n\n-Various
+    dangers will reside within your work area, avoid them."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2069,7 +2049,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Group 3
+  m_text: Team Dev
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3409,21 +3389,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Design
-
-    ///
-
-
-    Programmer
-
-    ///
-
-
-    Artist
-
-    ///
-
-'
+  m_text: "Producer / Audio\n Ethan Ariza\n\nProgrammer\n David Turner\n\nArtist\n
+    Syren\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
