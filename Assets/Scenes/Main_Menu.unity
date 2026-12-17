@@ -913,6 +913,7 @@ MonoBehaviour:
   startTab: {fileID: 126214759}
   instructionsTab: {fileID: 415684809}
   creditsTab: {fileID: 1968066584}
+  Quit: {fileID: 1518096908}
 --- !u!4 &192761706
 Transform:
   m_ObjectHideFlags: 0
@@ -3623,7 +3624,7 @@ GameObject:
   - component: {fileID: 1518096911}
   - component: {fileID: 1518096910}
   m_Layer: 5
-  m_Name: Quit
+  m_Name: Quit(Quit Game)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3695,7 +3696,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 192761705}
         m_TargetAssemblyTypeName: Menu_Manager, Assembly-CSharp
-        m_MethodName: Credits
+        m_MethodName: quit
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

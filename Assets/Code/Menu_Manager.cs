@@ -3,15 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class Menu_Manager : MonoBehaviour
 {
-    public GameObject startTab, instructionsTab, creditsTab;
+    public GameObject startTab, instructionsTab, creditsTab, Quit;
 
     // TIP: All of these are functions that are being used by the in engine unity buttons so if you dont know what the hell im doing here,
     // just scroll down in the inspector for the ui buttons and look what each one calls
     private void Start()
-    {
+    { 
         startTab.SetActive(false);
         instructionsTab.SetActive(false);
-        creditsTab.SetActive(false);
+        creditsTab.SetActive(false); 
+        
     }
     public void Levelselect()
     {
@@ -47,6 +48,9 @@ public class Menu_Manager : MonoBehaviour
     {
         SceneManager.LoadScene("Level_3");
     }
-   
+    public void quit()
+    {
+        Application.Quit();
+    }
     
 }

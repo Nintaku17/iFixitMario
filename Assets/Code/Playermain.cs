@@ -44,8 +44,8 @@ Vector2 hi;
     private float originalspeed;
     private float grourem = 0;
     private float grourtime = 0.2f;//0.142069f;
-    private bool jumpedddd = false;
-    private bool triggeredd = false;
+    private bool jumpedddd = false; 
+    private bool triggeredd = false; 
     private bool m_FacingRight = true;
     private Ethan ethan;
 
