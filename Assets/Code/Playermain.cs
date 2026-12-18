@@ -48,7 +48,8 @@ Vector2 hi;
     private bool triggeredd = false; 
     private bool m_FacingRight = true;
     private Ethan ethan;
-
+    public Transform bruh;
+    public bool johnny = false;
 
     public void Awake()
     {
@@ -117,7 +118,14 @@ Vector2 hi;
 
     void Update()
     {
-
+        if (johnny && Input.GetKeyDown(KeyCode.E))
+        {
+            for(int i = 0; i < bruh.childCount; i++)
+            {
+                bruh.GetChild(i).gameObject.SetActive(false);
+            }
+            bruh.GetChild(3).gameObject.SetActive(true);
+        }
         horiz=hi.x;
         //move = Input.GetAxisRaw("Horizontal");
         //Ground check
@@ -125,7 +133,7 @@ Vector2 hi;
 
         //Jump
         grourem -= Time.deltaTime;
-        if(MathF.Abs(myRB.linearVelocity.y)<=0.001f)
+        if(MathF.Abs(myRB.linearVelocity.y)<=0.005f)
         {
             
             jumpedddd = false;
@@ -258,21 +266,53 @@ Vector2 hi;
         }
 
     }
+
+     /*
+
+     */
     void Move()
     {
+                                bruh.GetChild(3).gameObject.SetActive(false);
+        
         if (Mathf.Abs(myRB.linearVelocity.x) >= 14)
         {
+
+            bruh.GetChild(0).gameObject.SetActive(false);
+            bruh.GetChild(1).gameObject.SetActive(true);
             myRB.linearVelocity = new Vector2((myRB.linearVelocity.normalized * 14f).x,myRB.linearVelocity.y);
         }
         myRB.linearVelocity += new Vector2(horiz * moveSpeed*Time.deltaTime*5f,0);
        
         if (horiz < 0 && m_FacingRight)
         {
+            if(!johnny){
+                        bruh.GetChild(3).gameObject.SetActive(false);
+
+            bruh.GetChild(0).gameObject.SetActive(false);
+            bruh.GetChild(1).gameObject.SetActive(true);
+            }
+
             Flip();
         }
         if (horiz > 0 && !m_FacingRight)
         {
+            if(!johnny){
+                        bruh.GetChild(3).gameObject.SetActive(false);
+
+            bruh.GetChild(0).gameObject.SetActive(false);
+            bruh.GetChild(1).gameObject.SetActive(true);
+            }
             Flip();
+        }
+        if (horiz == 0)
+        {
+            if(!johnny){
+                        bruh.GetChild(3).gameObject.SetActive(false);
+
+            bruh.GetChild(1).gameObject.SetActive(false);
+            bruh.GetChild(0).gameObject.SetActive(true);
+            }
+
         }
 
     }
@@ -281,8 +321,7 @@ Vector2 hi;
     {
         m_FacingRight = !m_FacingRight;
 
-        //transform.localScale = new Vector2(transform.localScale.x * -1, transform.localScale.y);
-
+            bruh.GetChild(1).transform.localScale = new Vector2(bruh.GetChild(1).transform.localScale.x * -1, bruh.GetChild(1).localScale.y);
 
 
     }

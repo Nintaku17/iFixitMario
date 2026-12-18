@@ -35,6 +35,9 @@ public class FixableObject : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            if(!Repaired){
+            other.GetComponent<Playermain>().johnny=true;
+            }
             Canfix = true;
         }
     }
@@ -43,6 +46,7 @@ public class FixableObject : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            other.GetComponent<Playermain>().johnny=false;
             Canfix = false;
         }
     }
